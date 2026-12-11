@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Spark & Hive
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Generated data & large binary outputs
+*.parquet
+Transformation/silver/
+data/
+
+# OS & IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
